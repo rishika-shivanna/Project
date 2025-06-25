@@ -1,26 +1,41 @@
-import React from 'react';
-import Product from './product';
+import React, { useEffect, useState } from "react";
+import HomeImage from "/HomeImage.png";
+import Product from './product;
 
+import { Routes, Route, useLocation, useNavigate } from "react-router-dom";
 const Home = () => {
+  const navigate = useNavigate();
+  const location = useLocation();
+  const [activeSection, setActiveSection] = useState("home");
   return (
-    <div className="bg-blue-300">
-      {/* Navbar */}
-      <nav className="bg-white shadow-md px-6 py-4 flex justify-between items-center sticky top-0 z-50">
-        <div className="text-xl ml-10 font-semibold text-green-600">MyApp</div>
-        <ul className="flex gap-6 text-gray-700 font-medium">
-          <li className="hover:text-green-600 cursor-pointer">Home</li>
-          <li className="hover:text-green-600 cursor-pointer">About</li>
-          {/* Scroll link to Product section */}
-          <li className="hover:text-green-600 cursor-pointer">
-            <a href="#product">Product</a>
-          </li>
-          <li className="hover:text-green-600 cursor-pointer">Contact</li>
-        </ul>
-      </nav>
+    <div>
+      <div className="flex flex-col md:flex-row items-center min-h-screen px-6 md:px-20 bg-white">
+        <div className="md:w-1/2 text-center md:text-left mt-10 md:-mt-52">
+          <p className="text-orange-500 font-bold tracking-wide text-lg uppercase">
+            Cure Care and More
+          </p>
+          <h1 className="text-blue-700 text-5xl md:text-6xl font-extrabold leading-tight">
+            Neuva Life
+            <br />
+            Science
+          </h1>
+          <p className="text-gray-700 mt-4 text-xl md:text-xl">
+            Creating a foundation for lifelong learning in
+            <br />
+            Skin Care for Babies
+          </p>
+          <button className="mt-8 bg-orange-500 hover:bg-orange-600 text-white font-semibold py-4 px-8 rounded">
+            Start Exploring
+          </button>
+        </div>
 
-      {/* Welcome Section */}
-      <div className="mt-[10px] flex justify-center items-center h-screen">
-        <h1 className="text-white text-4xl font-bold">Welcome to Neuva Life Sciences</h1>
+        <div className="relative md:w-1/2 flex justify-center">
+          <img
+            src={HomeImage}
+            alt="Mom lifting baby"
+            className="w-full mr-0 md:-mr-20 max-w-md md:max-w-2xl object-contain mt-10 md:-mt-36"
+          />
+        </div>
       </div>
 
       {/* Product Section */}
