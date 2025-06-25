@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import HomeImage from "/HomeImage.png";
-import Product from './product;
+import Product from './product';
 
 import { Routes, Route, useLocation, useNavigate } from "react-router-dom";
 const Home = () => {
