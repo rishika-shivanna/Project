@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import HomeImage from "/HomeImage.png";
-import Product from './product;
+import Product from './product';
 
 import { Routes, Route, useLocation, useNavigate } from "react-router-dom";
 const Home = () => {
@@ -11,20 +11,20 @@ const Home = () => {
     <div>
       <div className="flex flex-col md:flex-row items-center min-h-screen px-6 md:px-20 bg-white">
         <div className="md:w-1/2 text-center md:text-left mt-10 md:-mt-52">
-          <p className="text-orange-500 font-bold tracking-wide text-lg uppercase">
-            Cure Care and More
-          </p>
           <h1 className="text-blue-700 text-5xl md:text-6xl font-extrabold leading-tight">
             Neuva Life
             <br />
-            Science
+            Sciences
           </h1>
-          <p className="text-gray-700 mt-4 text-xl md:text-xl">
+          <p className="text-orange-500 mt-5 font-bold tracking-wide text-lg uppercase">
+            Cure Care and More
+          </p>
+          <p className="text-gray-700 mt-2 text-xl md:text-xl">
             Creating a foundation for lifelong learning in
             <br />
             Skin Care for Babies
           </p>
-          <button className="mt-8 bg-orange-500 hover:bg-orange-600 text-white font-semibold py-4 px-8 rounded">
+          <button className="mt-8 bg-orange-500 hover:bg-orange-600 text-white font-semibold py-3 px-8 rounded">
             Start Exploring
           </button>
         </div>

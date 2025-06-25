@@ -17,15 +17,15 @@ const HeaderMain = () => {
       <div className="flex flex-wrap items-center gap-10">
         <div className="flex items-center gap-2">
           <FaEnvelope />
-          <span>abc@gmail.com</span>
+          <span>customercare@neuvalifesciences.com</span>
         </div>
         <div className="flex items-center gap-2">
           <FaPhone />
-          <span>+91 9876543210</span>
+          <span>+91 9403892209</span>
         </div>
         <div className="flex items-center gap-2">
           <FaWhatsapp />
-          <span>+91 9876543210</span>
+          <span>+91 9313407899</span>
         </div>
       </div>
 
