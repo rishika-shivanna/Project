@@ -1,5 +1,3 @@
-import React, { useState, useEffect } from 'react';
-import { useNavigate, Link } from 'react-router-dom';
 import {
   FaEnvelope,
   FaPhone,
@@ -13,7 +11,7 @@ import {
 const HeaderMain = () => {
   return (
     <>
-    <div className="bg-orange-500 text-white px-6 py-5 flex flex-col md:flex-row justify-between items-center text-sm">
+    <div className="fixed top-0 left-0 w-full z-50 bg-orange-500 text-white px-6 py-5 flex flex-col md:flex-row justify-between items-center text-sm">
       <div className="flex flex-wrap items-center gap-10">
         <div className="flex items-center gap-2">
           <FaEnvelope />
