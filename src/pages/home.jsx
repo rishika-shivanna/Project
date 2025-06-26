@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from "react";
 import HomeImage from "/HomeImage.png";
-import Product from './product';
+import Product from "./product";
 
 import { Routes, Route, useLocation, useNavigate } from "react-router-dom";
+import About from "./about";
 const Home = () => {
   const navigate = useNavigate();
   const location = useLocation();
@@ -37,6 +38,23 @@ const Home = () => {
           />
         </div>
       </div>
+        <a
+          href="https://wa.me/919876543210"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="fixed bottom-8 right-8 z-50"
+        >
+          <img
+            src="/whatsapp.png"
+            alt="WhatsApp"
+            className="w-20 h-20 transition-transform hover:scale-110 cursor-pointer"
+          />
+        </a>
+
+      {/* About Section */}
+      <section id="about" className="px-0 py-0 bg-white">
+        <About />
+      </section>
 
       {/* Product Section */}
       <section id="product" className="px-0 py-0 bg-white">
