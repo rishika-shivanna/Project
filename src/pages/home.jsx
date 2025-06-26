@@ -1,13 +1,11 @@
+import HomeImage from "../../public/HomeImage.png";
+import Product from '../pages/product';
+
 import React, { useEffect, useState } from "react";
-import HomeImage from "/HomeImage.png";
-import Product from "./product";
 
 import { Routes, Route, useLocation, useNavigate } from "react-router-dom";
 import About from "./about";
 const Home = () => {
-  const navigate = useNavigate();
-  const location = useLocation();
-  const [activeSection, setActiveSection] = useState("home");
   return (
     <div>
       <div className="flex flex-col md:flex-row items-center min-h-screen px-6 md:px-20 bg-white">

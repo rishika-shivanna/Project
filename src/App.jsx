@@ -10,7 +10,7 @@ import Footer from './pages/footer';
 import React, { useState } from 'react';
 
 function App() {
-  const [activeSection, setActiveSection] = useState("home");
+  const [activeSection] = useState("home");
   return (
     <>
     <HeaderMain activeSection={activeSection} />
