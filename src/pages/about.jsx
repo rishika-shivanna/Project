@@ -1,15 +1,16 @@
 import React from "react";
 import BrainPuzzle from "/about_img1.png";
 import HandsPuzzle from "/about_img2.png";
-import BgTopRight from "/about_bg1.png";
-import BgBottomCenter from "/about_bg2.png";
-import BgLeftCenter from "/about_bg3.png";
-import BgLeftEnd from "/about_bg4.png";
-import BgRightEnd from "/about_bg5.png";
 import MissionImg from "/about_img3.png";
 import Vision from "/about_img4.png";
 
 import CardBg1 from "/Subtract_img.png";
+
+import BgTopRight from "/about_bg1.png";
+import BgBottomCenter from "/about_bg6.png";
+import BgLeftCenter from "/about_bg3.png";
+import BgLeftEnd from "/about_bg4.png";
+import BgRightEnd from "/about_bg5.png";
 
 import Badge1 from "/badge_1.png";
 import Badge2 from "/badge_2.png";
@@ -87,27 +88,27 @@ const About = () => {
         <img
           src={BgTopRight}
           alt="Top Right Decor"
-          className="absolute top-0 right-0 w-32 md:w-48 opacity-80 pointer-events-none z-0"
+          className="absolute top-24 right-0 w-32 md:w-52 opacity-80 pointer-events-none z-0"
         />
         <img
           src={BgBottomCenter}
           alt="Bottom Center Decor"
-          className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-40 md:w-60 opacity-80 pointer-events-none z-0"
+          className="absolute bottom-10 left-1/2 transform -translate-x-1/2 w-40 md:w-96 opacity-80 pointer-events-none z-0"
         />
         <img
           src={BgLeftCenter}
           alt="Left Center Decor"
-          className="absolute top-1/2 left-0 transform -translate-y-1/2 w-32 md:w-48 opacity-80 pointer-events-none z-0"
+          className="absolute top-60 left-0 transform -translate-y-1/2 w-32 md:w-72 opacity-80 pointer-events-none z-0"
         />
         <img
           src={BgLeftEnd}
           alt="Left End Decor"
-          className="absolute top-1/2 left-0 transform -translate-y-1/2 w-32 md:w-48 opacity-80 pointer-events-none z-0"
+          className="absolute top-1/3 left-0 transform -translate-y-1/2 w-32 md:w-60 opacity-80 pointer-events-none z-0"
         />
         <img
           src={BgRightEnd}
           alt="Right End Decor"
-          className="absolute top-1/2 left-0 transform -translate-y-1/2 w-32 md:w-48 opacity-80 pointer-events-none z-0"
+          className="absolute bottom-64 right-0 transform -translate-y-1/2 w-32 md:w-44 opacity-80 pointer-events-none z-0"
         />
 
         <h2 className="text-center text-2xl md:text-4xl font-semibold mb-12">
@@ -185,6 +186,12 @@ const About = () => {
         <h2 className="text-2xl md:text-4xl font-bold mb-12">
           OUR <span className="text-orange-500">VALUES</span>
         </h2>
+
+        <img src="/about_bg6.png" alt="Background" className="absolute bottom-5 left-1/2 transform -translate-x-1/2 w-40 md:w-96 opacity-80 pointer-events-none z-0" />
+
+        <img src="/about_bg7.png" alt="Background" className="absolute bottom-90 left-36 transform -translate-x-1/2 w-40 md:w-72 opacity-80 pointer-events-none z-0" />
+
+        <img src="/about_bg8.png" alt="Background" className="absolute top-24 -right-40 transform -translate-x-1/2 w-40 md:w-80 opacity-80 pointer-events-none z-0" />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {values.map((item) => (
