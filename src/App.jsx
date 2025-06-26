@@ -3,6 +3,10 @@ import Home from './pages/home';
 import NotFound from './pages/notFound';
 
 function App() {
+<<<<<<< feature/aboutPage
+=======
+  const [activeSection] = useState("home");
+>>>>>>> feature/project
   return (
     <>
       <Router>
