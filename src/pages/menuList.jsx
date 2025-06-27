@@ -21,7 +21,7 @@ const MenuList = () => {
             <a href='#contact'>CONTACT</a>
           </li>
           <li className="hover:text-green-600 cursor-pointer">
-            <a href='/blog'>BLOG</a>
+            <a href='#blog'>BLOG</a>
           </li>
         </ul>
       </nav>

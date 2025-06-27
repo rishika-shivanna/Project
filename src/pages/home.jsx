@@ -3,6 +3,7 @@ import Product from "./product";
 import HeaderMain from './header';
 import MenuList from './menuList';
 import Contact from "./contact";
+import Blog from "./blog";
 import About from "./about";
 import Footer from "./footer";
 import LandingPage from "./landingPage";
@@ -33,13 +34,17 @@ const Home = () => {
       <section id="product" className="px-0 py-0 bg-white">
         <Product />
       </section>
+
       <section id="gallery" className="px-0 py-0 bg-white">
         <Gallery />
+      </section>
+      <section id="blog" className="px-0 py-0 bg-white">
+        <Blog />
       </section>
         <section id="contact" className="px-0 py-0 bg-white">
         <Contact />
       </section>
-        <Footer />
+        <Footer />   
     </div>
   );
 };
