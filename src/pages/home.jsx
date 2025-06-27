@@ -38,14 +38,13 @@ const Home = () => {
       <section id="gallery" className="px-0 py-0 bg-white">
         <Gallery />
       </section>
-
       <section id="blog" className="px-0 py-0 bg-white">
         <Blog />
       </section>
-
-       <section id="footer" className="px-0 py-0 bg-white">
-        <Footer />
+        <section id="contact" className="px-0 py-0 bg-white">
+        <Contact />
       </section>
+        <Footer />   
     </div>
   );
 };

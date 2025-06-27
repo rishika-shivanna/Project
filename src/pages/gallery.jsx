@@ -1,3 +1,4 @@
+/* eslint-disable no-unused-vars */
 import Baby1 from "../../public/images/Baby1.png";
 import Baby2 from "../../public/images/Baby2.jpg";
 import Baby3 from "../../public/images/Baby3.png";
@@ -13,8 +14,7 @@ import Baby12 from "../../public/images/Baby12.jpg";
 
 import { motion } from "framer-motion";
 
-const Gallery = () => {
-  const HexImage = ({ src, top, right, delay, size = "small" }) => {
+ const HexImage = ({ src, top, right, delay, size = "small" }) => {
     const dimension =
       size === "large" ? "w-[190px] h-[190px]" : "w-[140px] h-[140px]";
     return (
@@ -46,6 +46,8 @@ const Gallery = () => {
       </motion.div>
     );
   };
+const Gallery = () => {
+ 
 
   return (
     <div className="relative w-full min-h-[105vh] bg-white overflow-hidden">
