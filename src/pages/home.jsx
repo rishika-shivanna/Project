@@ -1,9 +1,7 @@
 import HomeImage from "../../public/HomeImage.png";
-import Product from '../pages/product';
+import Product from "../pages/product";
+import Gallery from "./gallery";
 
-import React, { useEffect, useState } from "react";
-
-import { Routes, Route, useLocation, useNavigate } from "react-router-dom";
 import About from "./about";
 const Home = () => {
   return (
@@ -36,28 +34,29 @@ const Home = () => {
           />
         </div>
       </div>
-        <a
-          href="https://wa.me/919876543210"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="fixed bottom-8 right-8 z-50"
-        >
-          <img
-            src="/whatsapp.png"
-            alt="WhatsApp"
-            className="w-20 h-20 transition-transform hover:scale-110 cursor-pointer"
-          />
-        </a>
-
+      <a
+        href="https://wa.me/919876543210"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="fixed bottom-8 right-8 z-50"
+      >
+        <img
+          src="/whatsapp.png"
+          alt="WhatsApp"
+          className="w-20 h-20 transition-transform hover:scale-110 cursor-pointer"
+        />
+      </a>
       {/* About Section */}
       <section id="about" className="px-0 py-0 bg-white">
         <About />
       </section>
-
       {/* Product Section */}
       <section id="product" className="px-0 py-0 bg-white">
         <Product />
       </section>
+      <section id="gallery" className="px-0 py-0 bg-white">
+        <Gallery />
+      </section>{" "}
     </div>
   );
 };

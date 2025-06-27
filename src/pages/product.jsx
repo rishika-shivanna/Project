@@ -42,7 +42,7 @@ const Product = () => {
       {/* Background Bubbles */}
       <div className="absolute top-[65px] right-[-1rem] w-64 h-64 bg-orange-600 rounded-full opacity-90 z-0"></div>
       <div className="absolute top-[200px] right-[145px] w-40 h-40 bg-[#FCEBD4] rounded-full opacity-70 z-0"></div>
-      <div className="absolute top-[280px] left-[-7rem] w-80 h-80 bg-orange-400 rounded-full opacity-80 z-0"></div>
+      <div className="absolute top-[280px] left-[-7rem] w-80 h-80 bg-orange-600 rounded-full opacity-80 z-0"></div>
       <div className="absolute top-[500px] left-[-50px] w-56 h-56 bg-[#FFEFD5] rounded-full opacity-60 z-0"></div>
 
       <div className="relative z-10">
@@ -53,7 +53,7 @@ const Product = () => {
           Revolutionizing skin care for kids
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 ml-10px gap-0 justify-items-center px-52 py-10">
+        <div className="grid grid-cols-1 md:grid-cols-3 ml-10px gap-20 justify-items-center px-52 py-10">
           {/* CERABAR Card */}
           <div
             className="bg-gradient-to-br from-[#fdf1c3] to-[#f3cd67] rounded-3xl p-6 shadow-lg w-[320px] relative cursor-pointer"
@@ -73,7 +73,6 @@ const Product = () => {
               className="h-40 mt-16 mx-auto z-10 relative"
             />
 
-            {/* Decorative Bubble Images - stacked vertically */}
             <img
               src={Bubblebig}
               alt="Decorative Bubble Big"
