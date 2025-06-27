@@ -7,6 +7,8 @@ import About from "./about";
 import Footer from "./footer";
 import LandingPage from "./landingPage";
 import Whatsapp from "./whatsapp";
+import Gallery from "./gallery";
+
 
 const Home = () => {
   const [activeSection] = useState("home");
@@ -27,21 +29,16 @@ const Home = () => {
       <section id="about" className="px-0 py-0 bg-white">
         <About />
       </section>
-
       {/* Product Section */}
       <section id="product" className="px-0 py-0 bg-white">
         <Product />
       </section>
-
-      
-      <section id="contact" className="px-0 py-0 bg-white">
-        <Contact />
+      <section id="gallery" className="px-0 py-0 bg-white">
+        <Gallery />
       </section>
-
-      <section className="px-0 py-0 bg-white">
+       <section id="footer" className="px-0 py-0 bg-white">
         <Footer />
-      </section>
-      
+      </section>{" "}
     </div>
   );
 };
