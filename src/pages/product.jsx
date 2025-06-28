@@ -2,7 +2,6 @@ import { useState } from "react";
 import cerababy from "../../public/images/carasbar.png";
 import vcoil from "../../public/images/vcoil.png";
 import cerlo from "../../public/images/cerlo.png";
-import Mbaby from "../../public/images/Mbaby.png";
 import Baby from "../../public/images/Baby.png";
 import Cerebar from "./cerebar";
 import Vcoil from "./vcoil";
@@ -147,14 +146,6 @@ const Product = () => {
 
         {/* Baby Images */}
         <div className="flex justify-center items-start gap-20 flex-wrap -mt-20">
-          <div className="w-[36rem]">
-            <img
-              src={Mbaby}
-              alt="Baby feeding"
-              className="w-full h-[205px] mt-[29px] ml-[-350px] rounded-full object-scale-down"
-            />
-          </div>
-
           <div className="w-[20rem] mt-4">
             <img
               src={Baby}
