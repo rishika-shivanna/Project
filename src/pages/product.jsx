@@ -2,7 +2,7 @@ import { useState } from "react";
 import cerababy from "../../public/images/carasbar.png";
 import vcoil from "../../public/images/vcoil.png";
 import cerlo from "../../public/images/cerlo.png";
-import Mother from "../../public/images/Mbaby.png";
+import Mother from "../../public/images/MBaby.png";
 import Baby from "../../public/images/Baby.png";
 import Cerebar from "./cerebar";
 import Vcoil from "./vcoil";
