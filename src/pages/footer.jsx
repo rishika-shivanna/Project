@@ -15,37 +15,37 @@ const Footer = () => {
         <div className="space-y-4">
           <h4 className="text-xl font-semibold ml-5">Reach us</h4>
 
-          <div class="flex items-center space-x-4">
-            <div class="flex items-center justify-center space-x-2">
+          <div className="flex items-center space-x-4">
+            <div className="flex items-center justify-center space-x-2">
               <a
                 href="tel:9313407899"
-                class="flex items-center space-x-1 text-white hover:underline"
+                className="flex items-center space-x-1 text-white hover:underline"
               >
-                <FaPhoneAlt class="text-2xl" />
+                <FaPhoneAlt className="text-2xl" />
                 <span>9313407899</span>
               </a>
-              <span class="text-white">|</span>
-              <a href="tel:9403892209" class="text-white hover:underline">
+              <span className="text-white">|</span>
+              <a href="tel:9403892209" className="text-white hover:underline">
                 <span>9403892209</span>
               </a>
             </div>
           </div>
-          <div class="flex items-center justify-center space-x-2">
+          <div className="flex items-center justify-center space-x-2">
             <a
               href="mailto:customercare@neuvalifsciences.com"
-              class="flex items-center space-x-1 text-white hover:underline"
+              className="flex items-center space-x-1 text-white hover:underline"
             >
-              <FaEnvelopeOpen class="text-2xl" />
+              <FaEnvelopeOpen className="text-2xl" />
               <span>customercare@neuvalifsciences.com</span>
             </a>
           </div>
 
-          <div class="flex items-center justify-center space-x-2">
+          <div className="flex items-center justify-center space-x-2">
             <a
               href="https://www.google.com/maps/search/?api=1&query=135+4th+Cross+Century+Eden+SH+9+Bisuvana+halli+Doddaballapur+Main+Road+Bengaluru+Karnataka+561203"
-              class="flex items-center space-x-4 text-white hover:underline"
+              className="flex items-center space-x-4 text-white hover:underline"
             >
-              <FaMapMarkerAlt class="text-7xl -mt-4" />
+              <FaMapMarkerAlt className="text-7xl -mt-4" />
               <span>
                 {" "}
                 #135, 4th Cross, Century Eden, SH 9, Bisuvana halli,
