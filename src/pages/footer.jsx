@@ -9,7 +9,7 @@ const Footer = () => {
         <h2 className="text-5xl ml-28 font-semibold">Neuva Life Sciences</h2>
       </div>
       <div className="container px-10">
-        <hr className="w-[1425px] border-t-2 border-white opacity-40 mb-10" />{" "}
+        <hr className="md:w-[1425px] border-t-2 border-white opacity-40 mb-10" />{" "}
       </div>
       <div className="w-full grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 px-10 pb-16">
         <div className="space-y-4">
