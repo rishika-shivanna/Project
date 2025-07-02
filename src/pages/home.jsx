@@ -18,27 +18,27 @@ const Home = () => {
       <HeaderMain activeSection={activeSection} />
       <MenuList activeSection={activeSection} />
       
-      <section id="home" className="px-0 py-0 bg-white">
+      <section id="home" className="px-0 py-0 bg-white pt-5">
         <LandingPage />
       </section>
 
-      <section className="px-0 py-0 bg-white">
+      <section className="px-0 py-0 bg-white pt-5">
         <Whatsapp />
         </section>
 
       {/* About Section */}
-      <section id="about" className="px-0 py-0 bg-white">
+      <section id="about" className="px-0 py-0 bg-white pt-20">
         <About />
       </section>
       {/* Product Section */}
-      <section id="product" className="px-0 py-0 bg-white">
+      <section id="product" className="px-0 py-0 bg-white pt-5">
         <Product />
       </section>
 
-      <section id="gallery" className="px-0 py-0 bg-white">
+      <section id="gallery" className="px-0 py-0 bg-white pt-5">
         <Gallery />
       </section>
-      <section id="blog" className="px-0 py-0 bg-white">
+      <section id="blog" className="px-0 py-0 bg-white pt-5">
         <Blog />
       </section>
         <section id="contact" className="px-0 py-0 bg-white">

@@ -84,7 +84,7 @@ const values = [
 const About = () => {
   return (
     <>
-      <section className="bg-white py-16 px-6 md:px-20 text-black relative overflow-hidden mt-5 md:-mt-16">
+      <div className="bg-white py-16 px-6 md:px-20 text-black relative overflow-hidden mt-5 md:-mt-16">
         <img
           src={BgTopRight}
           alt="Top Right Decor"
@@ -181,7 +181,7 @@ const About = () => {
           </div>
           <img src={Vision} alt="Hands Puzzle" className="w-60 md:w-96" />
         </div>
-      </section>
+      </div>
       <section className="bg-gray-100 py-16 px-6 md:px-20 md:h-screen text-center relative">
         <h2 className="text-2xl md:text-4xl font-bold mb-12">
           OUR <span className="text-orange-500">VALUES</span>

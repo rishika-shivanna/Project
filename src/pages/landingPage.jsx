@@ -19,7 +19,7 @@ const LandingPage = () => {
             Skin Care for Babies
           </p>
           <button className="mt-8 bg-orange-500 hover:bg-orange-600 text-white font-semibold py-3 px-8 rounded">
-            Start Exploring
+            <a href="#about" className="text-white">Start Exploring</a>
           </button>
         </div>
 
