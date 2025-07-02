@@ -65,22 +65,70 @@ const Footer = () => {
             <h4 className="text-2xl -ml-5 font-semibold">Company</h4>
             <ul className="space-y-2">
               <li>
-                <a href="#about" className="hover:underline">
+                <a
+                  href="#about"
+                  className="hover:underline"
+                  onClick={e => {
+                    e.preventDefault();
+                    const section = document.getElementById('about');
+                    if (section) {
+                      const navHeight = 80; // Adjust to match your nav height
+                      const y = section.getBoundingClientRect().top + window.scrollY - navHeight;
+                      window.scrollTo({ top: y, behavior: "smooth" });
+                    }
+                  }}
+                >
                   About
                 </a>
               </li>
               <li>
-                <a href="#contact" className="hover:underline">
+                <a
+                  href="#contact"
+                  className="hover:underline"
+                  onClick={e => {
+                    e.preventDefault();
+                    const section = document.getElementById('contact');
+                    if (section) {
+                      const navHeight = 80;
+                      const y = section.getBoundingClientRect().top + window.scrollY - navHeight;
+                      window.scrollTo({ top: y, behavior: "smooth" });
+                    }
+                  }}
+                >
                   Contact
                 </a>
               </li>
               <li>
-                <a href="#blog" className="hover:underline">
+                <a
+                  href="#blog"
+                  className="hover:underline"
+                  onClick={e => {
+                    e.preventDefault();
+                    const section = document.getElementById('blog');
+                    if (section) {
+                      const navHeight = 80;
+                      const y = section.getBoundingClientRect().top + window.scrollY - navHeight;
+                      window.scrollTo({ top: y, behavior: "smooth" });
+                    }
+                  }}
+                >
                   Blogs
                 </a>
               </li>
               <li>
-                <a href="#gallery" className="hover:underline">
+                <a
+                  href="#gallery"
+                  className="hover:underline"
+                  onClick={e => {
+                    e.preventDefault();
+                    const section = document.getElementById('gallery');
+                    if (section) {
+                      const navHeight = 80;
+                      const y = section.getBoundingClientRect().top + window.scrollY - navHeight;
+                      window.scrollTo({ top: y, behavior: "smooth" });
+                    }
+                  }}
+                >
                   Gallery
                 </a>
               </li>
