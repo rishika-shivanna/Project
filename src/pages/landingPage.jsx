@@ -27,7 +27,7 @@ const LandingPage = () => {
           <img
             src={HomeImage}
             alt="Mom lifting baby"
-            className="w-full mr-0 md:-mr-20 max-w-md md:max-w-2xl object-contain mt-4"
+            className="w-full mr-0  max-w-md md:max-w-2xl object-contain mt-4"
           />
         </div>
       </div>

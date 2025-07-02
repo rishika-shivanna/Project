@@ -91,7 +91,7 @@ const Contact = () => {
               <input
                 type="text"
                 id="firstName"
-                placeholder=" "
+                placeholder="John "
                 className="border-b border-gray-300 focus:outline-none focus:border-orange-500 py-2 placeholder-transparent"
               />
             </div>
@@ -114,7 +114,7 @@ const Contact = () => {
               <input
                 type="email"
                 id="email"
-                placeholder=" "
+                placeholder="example@gmail.com "
                 className="border-b border-gray-300 focus:outline-none focus:border-orange-500 py-2 placeholder-transparent"
               />
             </div>

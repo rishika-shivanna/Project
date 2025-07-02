@@ -77,7 +77,7 @@ const values = [
     id: "04",
     title: "Purpose Driven",
     description:
-      "We unite science and compassion to foster well-being and peace of mind."
+      "We unite sciences and compassion to foster well-being and peace of mind."
   },
 ];
 
@@ -113,7 +113,7 @@ const About = () => {
 
         <h2 className="text-center text-2xl md:text-4xl font-semibold mb-12">
           ABOUT{" "}
-          <span className="text-orange-500 font-bold">NEUVA LIFE SCIENCE</span>
+          <span className="text-orange-500 font-bold">NEUVA LIFE SCIENCES</span>
         </h2>
 
         {/* Essence Section */}

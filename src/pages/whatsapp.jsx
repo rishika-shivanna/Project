@@ -23,7 +23,7 @@ const Whatsapp = () => {
     const trimmedMessage = message.trim();
     if (!trimmedMessage) return;
 
-    const phoneNumber = "918861720903";
+    const phoneNumber = "919313407899";
     const encodedMessage = encodeURIComponent(message);
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
     window.open(whatsappUrl, "_blank");

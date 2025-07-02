@@ -14,41 +14,39 @@ import Baby12 from "../../public/images/Baby12.jpg";
 
 import { motion } from "framer-motion";
 
- const HexImage = ({ src, top, right, delay, size = "small" }) => {
-    const dimension =
-      size === "large" ? "w-[190px] h-[190px]" : "w-[140px] h-[140px]";
-    return (
-      <motion.div
-        className={`absolute ${dimension} border-[3px] border-[#FF6600] bg-[#FF6600]`} // 👈 set background to orange
-        style={{
-          top: `${top}px`,
-          right: `${right}px`,
-          clipPath:
-            "polygon(25% 6.7%, 75% 6.7%, 100% 50%, 75% 93.3%, 25% 93.3%, 0% 50%)",
-        }}
-        initial={{ opacity: 0, scale: 0.8 }}
-        animate={{ opacity: [0, 1, 1, 0], scale: [0.8, 1, 1, 0.8] }}
-        transition={{
-          delay,
-          duration: 5,
-          repeat: Infinity,
-          repeatType: "loop",
-          repeatDelay: 2,
-          ease: "easeInOut",
-        }}
-      >
-        <img
-          src={src}
-          alt="baby"
-          className="w-full h-full object-cover"
-          style={{ clipPath: "inherit" }} 
-        />
-      </motion.div>
-    );
-  };
+const HexImage = ({ src, top, right, delay, size = "small" }) => {
+  const dimension =
+    size === "large" ? "w-[190px] h-[190px]" : "w-[140px] h-[140px]";
+  return (
+    <motion.div
+      className={`absolute ${dimension} border-[3px] border-[#FF6600] bg-[#FF6600]`} // 👈 set background to orange
+      style={{
+        top: `${top}px`,
+        right: `${right}px`,
+        clipPath:
+          "polygon(25% 6.7%, 75% 6.7%, 100% 50%, 75% 93.3%, 25% 93.3%, 0% 50%)",
+      }}
+      initial={{ opacity: 0, scale: 0.8 }}
+      animate={{ opacity: [0, 1, 1, 0], scale: [0.8, 1, 1, 0.8] }}
+      transition={{
+        delay,
+        duration: 5,
+        repeat: Infinity,
+        repeatType: "loop",
+        repeatDelay: 2,
+        ease: "easeInOut",
+      }}
+    >
+      <img
+        src={src}
+        alt="baby"
+        className="w-full h-full object-cover"
+        style={{ clipPath: "inherit" }}
+      />
+    </motion.div>
+  );
+};
 const Gallery = () => {
- 
-
   return (
     <div className="relative w-full min-h-[105vh] bg-white overflow-hidden">
       <div className="absolute -top-12 left-[-64px] w-60 h-60 bg-[#FFF1E6] rounded-full" />
@@ -63,29 +61,24 @@ const Gallery = () => {
       <div className="absolute bottom-[-64px] right-[-64px] w-32 h-32 bg-orange-600 rounded-full z-0" />
       <div className="absolute bottom-0 right-0 w-[120px] h-[120px] bg-[#FFEFD5] rounded-full opacity-40 z-0"></div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 py-20">
-        <div className="space-y-6 md:space-y-8 ml-20 lg:w-1/2">
-          <h2 className="text-8xl ml-[-110px] mt-[80px] sm:text-4xl lg:text-6xl font-extrabold text-orange-600">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 py-20 flex flex-col lg:flex-row items-center lg:items-start justify-between gap-12">
+        {/* Text Content */}
+        <div className="space-y-6 md:space-y-8 lg:w-1/2 text-center lg:text-left px-4">
+          <h2 className="text-5xl sm:text-4xl lg:text-6xl font-extrabold text-orange-600">
             FUTURE STARS
           </h2>
-
-          <p className="text-2xl sm:text-3xl ml-[-105px] font-semibold text-blue-700 leading-[60px]">
-            BECAUSE BABY SKIN IS MORE <br />
-            THAN <span className="text-orange-600">
-              {" "}
-              BEAUTIFUL{" "}
-            </span>—IT&apos;S <br />
-            DELICATE, SENSITIVE, AND <br />
-            <span className="text-orange-600">WORTH PROTECTING</span>
-          </p>
-
-          <p className="text-xl ml-[-105px] text-gray-500">
-            Here’s a little peek into the joy, care, and science that inspire
+          <p className="text-xl sm:text-3xl font-semibold text-blue-700 leading-[50px]">
+            BECAUSE BABY'S SKIN IS MORE <br />
+            THAN JUST <span className="text-orange-600">BEAUTIFUL</span> — IT’S{" "}
             <br />
+            DELICATE, SENSITIVE, AND <br />
+            <span className="text-orange-600">WORTH PROTECTING!!</span>
+          </p>
+          <p className="text-lg text-gray-500">
+            Here’s a little peek into the joy, care, and science that inspire
             everything we do.
           </p>
-
-          <button className="inline-flex items-center -ml-24 px-6 py-2 border font-medium border-orange-600 border-3xl text-orange-600 rounded-md transition">
+          <button className="inline-flex items-center px-6 py-2 border font-medium border-orange-600 text-orange-600 rounded-md transition">
             SEE THE SCIENCE BEHIND THE CARE
             <div className="bg-gray-200 rounded-full p-1 ml-2 inline-flex items-center justify-center">
               <svg
@@ -104,38 +97,33 @@ const Gallery = () => {
             </div>
           </button>
         </div>
-      </div>
-      <div className="absolute top-[50px] right-[140px] w-[600px] h-[600px]">
-        {[
-          {
-            src: Baby1,
-            top: -20,
-            left: 20,
-            right: 90,
-            delay: 0,
-            size: "large",
-          },
-          { src: Baby2, top: 100, right: 0, delay: 0.2, size: "small" },
-          { src: Baby3, top: 60, right: 245, delay: 0.4, size: "large" },
-          { src: Baby4, top: 150, right: 100, delay: 0.6, size: "large" },
-          { src: Baby5, top: 280, right: -30, delay: 0.8, size: "large" },
-          { src: Baby6, top: 240, right: 300, delay: 1, size: "small" },
-          { src: Baby11, top: 160, right: 400, delay: 1.0, size: "small" },
-          { src: Baby7, top: 320, right: 160, delay: 1.2, size: "large" },
-          { src: Baby8, top: 480, right: 80, delay: 1.4, size: "small" },
-          { src: Baby9, top: 370, right: 340, delay: 1.6, size: "large" },
-          { src: Baby10, top: 500, right: 215, delay: 1.8, size: "large" },
-          { src: Baby12, top: 500, right: -90, delay: 2.2, size: "large" },
-        ].map((item, i) => (
-          <HexImage
-            key={i}
-            src={item.src}
-            top={item.top}
-            right={item.right}
-            delay={item.delay}
-            size={item.size}
-          />
-        ))}
+
+        {/* Animated Images */}
+        <div className="relative w-full h-[600px] lg:w-[600px] -ml-80 sm:-ml-80">
+          {[
+            { src: Baby1, top: -20, right: 90, delay: 0, size: "large" },
+            { src: Baby2, top: 100, right: 0, delay: 0.2, size: "small" },
+            { src: Baby3, top: 60, right: 245, delay: 0.4, size: "large" },
+            { src: Baby4, top: 150, right: 100, delay: 0.6, size: "large" },
+            { src: Baby5, top: 280, right: -30, delay: 0.8, size: "large" },
+            { src: Baby6, top: 240, right: 300, delay: 1, size: "small" },
+            { src: Baby11, top: 160, right: 400, delay: 1.0, size: "small" },
+            { src: Baby7, top: 320, right: 160, delay: 1.2, size: "large" },
+            { src: Baby8, top: 480, right: 80, delay: 1.4, size: "small" },
+            { src: Baby9, top: 370, right: 340, delay: 1.6, size: "large" },
+            { src: Baby10, top: 500, right: 215, delay: 1.8, size: "large" },
+            { src: Baby12, top: 500, right: -90, delay: 2.2, size: "large" },
+          ].map((item, i) => (
+            <HexImage
+              key={i}
+              src={item.src}
+              top={item.top}
+              right={item.right}
+              delay={item.delay}
+              size={item.size}
+            />
+          ))}
+        </div>
       </div>
     </div>
   );

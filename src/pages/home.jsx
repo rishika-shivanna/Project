@@ -10,41 +10,49 @@ import LandingPage from "./landingPage";
 import Whatsapp from "./whatsapp";
 import Gallery from "./gallery";
 
-
 const Home = () => {
   const [activeSection] = useState("home");
-  return (
-    <div>
-      <HeaderMain activeSection={activeSection} />
-      <MenuList activeSection={activeSection} />
-      
-      <section id="home" className="px-0 py-0 bg-white">
-        <LandingPage />
-      </section>
 
-      <section className="px-0 py-0 bg-white">
-        <Whatsapp />
+  return (
+    <div className="w-full max-w-[110vw]">
+      {/* Fixed Header */}
+      <HeaderMain activeSection={activeSection} />
+
+      {/* Fixed Navbar */}
+      <MenuList activeSection={activeSection} />
+
+      {/* Add enough top padding to push content below fixed Header + Navbar */}
+      <div className="pt-[120px]"> {/* Adjust as needed */}
+        <section id="home" className="bg-white">
+          <LandingPage />
         </section>
 
-      {/* About Section */}
-      <section id="about" className="px-0 py-0 bg-white">
-        <About />
-      </section>
-      {/* Product Section */}
-      <section id="product" className="px-0 py-0 bg-white">
-        <Product />
-      </section>
+        <section className="bg-white">
+          <Whatsapp />
+        </section>
 
-      <section id="gallery" className="px-0 py-0 bg-white">
-        <Gallery />
-      </section>
-      <section id="blog" className="px-0 py-0 bg-white">
-        <Blog />
-      </section>
-        <section id="contact" className="px-0 py-0 bg-white">
-        <Contact />
-      </section>
-        <Footer />   
+        <section id="about" className="bg-white">
+          <About />
+        </section>
+
+        <section id="product" className="bg-white">
+          <Product />
+        </section>
+
+        <section id="gallery" className="bg-white">
+          <Gallery />
+        </section>
+
+        <section id="blog" className="bg-white">
+          <Blog />
+        </section>
+
+        <section id="contact" className="bg-white">
+          <Contact />
+        </section>
+
+        <Footer />
+      </div>
     </div>
   );
 };
