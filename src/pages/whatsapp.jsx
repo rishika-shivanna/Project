@@ -56,7 +56,7 @@ const Whatsapp = () => {
           <div className="bg-green-600 text-white px-4 py-3 flex justify-between items-center">
             <div className="flex items-center gap-2">
               <img src="/whatsapp-icon.png" alt="Logo" className="w-8 h-8" />
-              <span className="font-semibold">Neuva Life Science</span>
+              <span className="font-semibold">Neuva Life Sciences</span>
             </div>
             <button
               onClick={() => setIsOpen(false)}
