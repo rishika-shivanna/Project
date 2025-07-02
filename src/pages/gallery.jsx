@@ -78,7 +78,10 @@ const Gallery = () => {
             Here’s a little peek into the joy, care, and science that inspire
             everything we do.
           </p>
-          <button className="inline-flex items-center px-6 py-2 border font-medium border-orange-600 text-orange-600 rounded-md transition">
+          <a
+            href="#blog"
+            className="inline-flex items-center px-6 py-2 border font-medium border-orange-600 text-orange-600 rounded-md transition"
+          >
             SEE THE SCIENCE BEHIND THE CARE
             <div className="bg-gray-200 rounded-full p-1 ml-2 inline-flex items-center justify-center">
               <svg
@@ -95,7 +98,7 @@ const Gallery = () => {
                 />
               </svg>
             </div>
-          </button>
+          </a>
         </div>
 
         {/* Animated Images */}

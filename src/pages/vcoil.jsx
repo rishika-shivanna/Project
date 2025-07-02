@@ -54,7 +54,7 @@ const Vcoil = () => {
         <img
           src={Maskgroup6}
           alt="Dermatologist tested"
-          className="w-12 h-12"
+          className="w-12 ml-10 h-12"
         />
       ),
       key: "dermatologist",
@@ -95,7 +95,7 @@ const Vcoil = () => {
           <span className="text-[#003180] ">skin care for kids</span>
         </h1>
         <p className="text-gray-800 text-lg font-semibold   leading-relaxed">
-          VCOIL is a blend of e100% essential natural oils. VCOIL contains
+          VCOIL is a blend of 100% essential natural oils. VCOIL contains
           Virgin Coconut oil, Argan oil and Shea butter. VCOIL is paraben free,
           Fragrance free, Chemical free and preservative free.
         </p>
@@ -120,9 +120,7 @@ const Vcoil = () => {
 
         <div className="flex flex-row items-center justify-center w-full relative min-h-[340px]">
           <div className="flex flex-col items-end mr-[40px]">
-            <h2 className="text-6xl font-extrabold text-gray-800 mr-36 mb-8 text-center">
-              VCOIL
-            </h2>
+            
             <img
               src={VcoilImage}
               alt="Cerebar product"
@@ -130,9 +128,9 @@ const Vcoil = () => {
             />
           </div>
           <div className="flex flex-col justify-center items-start">
-            <p className="text-3xl font-bold text-gray-800 z-10 text-left leading-snug whitespace-pre-line">
+            <p className="text-3xl font-bold text-[#003180] z-10 text-left leading-snug whitespace-pre-line">
+             Soothing{"\n"}
               Baby{"\n"}
-              soothing{"\n"}
               massage oil
             </p>
           </div>

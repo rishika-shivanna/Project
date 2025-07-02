@@ -187,7 +187,7 @@ const About = () => {
           OUR <span className="text-orange-500">VALUES</span>
         </h2>
 
-        <img src="/about_bg6.png" alt="Background" className="absolute bottom-5 left-1/2 transform -translate-x-1/2 w-40 md:w-96 opacity-80 pointer-events-none z-0" />
+        <img src="/about_bg6.png" alt="Background" className="absolute bottom-5 left-1/2 transform -translate-x-1/2 w-40 md:w-96 opacity-80 pointer-events-none z-10" />
 
         <img src="/about_bg7.png" alt="Background" className="absolute bottom-90 left-36 transform -translate-x-1/2 w-40 md:w-72 opacity-80 pointer-events-none z-0" />
 
@@ -207,7 +207,7 @@ const About = () => {
               />
 
               {/* Icon with Circle Background */}
-              <div className="absolute top-10 z-20">
+              <div className="absolute top-10 z-0">
                 <img
                   src={imageMap[item.src3]}
                   alt="circle"

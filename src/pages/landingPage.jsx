@@ -1,9 +1,9 @@
 import React from 'react'
-import HomeImage from "/HomeImage.png";
+import HomeImage from "../../public/HomeImage.png";
 
 const LandingPage = () => {
   return (
-    <div className="flex flex-col md:flex-row items-center min-h-screen px-6 md:px-20 bg-white mb-28">
+    <div className="flex flex-col md:flex-row items-center min-h-screen px-6 -mt-44 md:px-20 bg-white ">
         <div className="md:w-1/2 text-center md:text-left mt-10 md:mt-0">
           <h1 className="text-blue-700 text-5xl md:text-6xl font-extrabold leading-tight">
             Neuva Life

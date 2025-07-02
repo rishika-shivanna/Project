@@ -15,9 +15,8 @@ import Vcoil from "./vcoil";
 
 const Cerebar = () => {
   const [selectedProduct, setSelectedProduct] = useState("cerebar");
- if (selectedProduct === "cerlo") return <Cerlo />;
+  if (selectedProduct === "cerlo") return <Cerlo />;
   if (selectedProduct === "vcoil") return <Vcoil />;
-
 
   const features = [
     {
@@ -53,7 +52,7 @@ const Cerebar = () => {
         <img
           src={Maskgroup6}
           alt="Dermatologist tested"
-          className="w-12 h-12"
+          className="w-12 ml-10 h-12"
         />
       ),
       key: "dermatologist",
@@ -120,41 +119,63 @@ const Cerebar = () => {
         <div className="flex flex-row items-center justify-center w-full relative min-h-[340px]">
           <div className="flex flex-col items-end mr-[40px]">
             <h2 className="text-6xl font-extrabold text-gray-800 mr-36 mb-8 text-center">
-              Cerebar
             </h2>
+            {/* <h2 className="text-4xl font-montserrat">
+              <span className="text-[#00B5E2]">CER</span>
+              <span className="text-[#FDB913]">LO</span>
+            </h2> */}
+            {/* <img
+              src="images/CERABAR_logo_1.png"
+              alt="Cerabar product"
+              className="w-[140px] mr-36 mb-8"
+            /> */}
             <img
               src={CerebarImage}
-              alt="Cerebar product"
+              alt="Cerabar product"
               className="w-[340px] h-auto ml-72 object-contain z-10 mb-0"
             />
           </div>
           <div className="flex flex-col justify-center items-start">
-            <p className="text-3xl font-bold text-gray-800 z-10 text-left leading-snug whitespace-pre-line">
-              Baby{"\n"}
-              Moisturising{"\n"}
-              cream and lotion
+            
+            <p className="text-3xl font-bold text-[#003180] z-10 text-left leading-snug whitespace-pre-line">
+              Baby Moisturising{"\n"}
+              Bathing Bar{"\n"}
             </p>
           </div>
         </div>
       </div>
-     <div className="absolute bottom-2 right-2 flex gap-2 z-10">
+      <div className="absolute bottom-2 right-2 flex gap-2 z-10">
         {/* CERLO Mini Card */}
         <div
           onClick={() => setSelectedProduct("cerlo")}
           className="cursor-pointer bg-gradient-to-br from-[#c1ecff] to-[#76cfff] rounded-xl p-2 shadow-md w-[140px] h-[200px] relative overflow-hidden"
         >
-          <h3 className="text-black text-xs font-bold text-center mb-1 uppercase tracking-wide">CERLO</h3>
+          <h3 className="text-black text-xs font-bold text-center mb-1 uppercase tracking-wide">
+            CERLO
+          </h3>
           <p className="text-black text-[10px] font-medium leading-tight mb-2 text-center">
             Baby Moisturising <br />
             cream and lotion
           </p>
           <div className="relative w-full h-16 flex justify-center items-start mb-2">
             <div className="relative w-full -ml-12 h-24 mb-2">
-              <img src={bubblebig} alt="Bubble Big" className="absolute left-10 top-[10px] w-8 h-8 opacity-70 rounded-full bg-blue-300 mix-blend-multiply" />
-              <img src={bubble} alt="Bubble Small" className="absolute left-10 top-[45px] w-4 h-4 opacity-70 rounded-full bg-blue-300 mix-blend-multiply" />
+              <img
+                src={bubblebig}
+                alt="Bubble Big"
+                className="absolute left-10 top-[10px] w-8 h-8 opacity-70 rounded-full bg-blue-300 mix-blend-multiply"
+              />
+              <img
+                src={bubble}
+                alt="Bubble Small"
+                className="absolute left-10 top-[45px] w-4 h-4 opacity-70 rounded-full bg-blue-300 mix-blend-multiply"
+              />
             </div>
           </div>
-          <img src={Mini2} alt="Cerlo" className="h-20 -mt-7 mx-auto z-10 relative" />
+          <img
+            src={Mini2}
+            alt="Cerlo"
+            className="h-20 -mt-7 mx-auto z-10 relative"
+          />
         </div>
 
         {/* VCOIL Mini Card */}
@@ -162,18 +183,32 @@ const Cerebar = () => {
           onClick={() => setSelectedProduct("vcoil")}
           className="cursor-pointer bg-gradient-to-br from-[#d9f8c1] to-[#a1e694] rounded-xl p-2 shadow-md w-[140px] h-[200px] relative overflow-hidden"
         >
-          <h3 className="text-black text-xs font-bold text-center mb-1 uppercase tracking-wide">VCOIL</h3>
+          <h3 className="text-black text-xs font-bold text-center mb-1 uppercase tracking-wide">
+            VCOIL
+          </h3>
           <p className="text-black text-[10px] font-medium leading-tight mb-2 text-center">
             Soothing baby massage oil <br />
             for relaxation
           </p>
           <div className="relative w-full h-16 flex justify-center items-start mb-2">
             <div className="relative w-full -ml-10 h-24 mb-2">
-              <img src={bubblebig} alt="Bubble Big" className="absolute left-10 top-[10px] w-8 h-8 opacity-70 rounded-full bg-green-300 mix-blend-multiply" />
-              <img src={bubble} alt="Bubble Small" className="absolute left-10 top-[45px] w-4 h-4 opacity-70 rounded-full bg-green-300 mix-blend-multiply" />
+              <img
+                src={bubblebig}
+                alt="Bubble Big"
+                className="absolute left-10 top-[10px] w-8 h-8 opacity-70 rounded-full bg-green-300 mix-blend-multiply"
+              />
+              <img
+                src={bubble}
+                alt="Bubble Small"
+                className="absolute left-10 top-[45px] w-4 h-4 opacity-70 rounded-full bg-green-300 mix-blend-multiply"
+              />
             </div>
           </div>
-          <img src={Mini1} alt="Vcoil" className="h-20 -mt-7 mx-auto z-10 relative" />
+          <img
+            src={Mini1}
+            alt="Vcoil"
+            className="h-20 -mt-7 mx-auto z-10 relative"
+          />
         </div>
       </div>
     </div>

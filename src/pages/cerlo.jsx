@@ -126,9 +126,7 @@ const Cerlo = () => {
 
         <div className="flex flex-row items-center justify-center w-full relative min-h-[340px]">
           <div className="flex flex-col items-end mr-[40px]">
-            <h2 className="text-6xl font-extrabold text-gray-800 mr-[225px] mb-8 text-center">
-              Cerlo
-            </h2>
+            
             <img
               src={Cerloo}
               alt="Cerebar product"
@@ -136,10 +134,10 @@ const Cerlo = () => {
             />
           </div>
           <div className="flex flex-col justify-center items-start">
-            <p className="text-3xl font-bold text-gray-800 z-10 text-left leading-snug whitespace-pre-line">
-              Baby skin{"\n"}
-              cleanser and{"\n"}
-              Bar
+            <p className="text-3xl font-bold text-[#003180] z-10 text-left leading-snug whitespace-pre-line">
+              Baby{"\n"}
+              Moisturising{"\n"}
+              cream and lotion
             </p>
           </div>
         </div>
@@ -150,7 +148,7 @@ const Cerlo = () => {
           className="cursor-pointer bg-gradient-to-br from-[#c1ecff] to-[#76cfff] rounded-xl p-2 shadow-md w-[140px] h-[200px] relative overflow-hidden"
         >
           <h3 className="text-black text-xs font-bold text-center mb-1 uppercase tracking-wide">
-            CEREBAR
+            CERABAR
           </h3>
           <p className="text-black text-[10px] font-medium leading-tight mb-2 text-center">
             Gentle Cleanser for
@@ -190,7 +188,7 @@ const Cerlo = () => {
             VCOIL
           </h3>
           <p className="text-black text-[10px] font-medium leading-tight mb-2 text-center">
-            Soothing baby massage oil <br />
+             Soothing baby massage oil <br />
             for relaxation
           </p>
 

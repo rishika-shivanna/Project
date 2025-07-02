@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import MessageSound from "/audio/Whatsapp_Message.mp3"; 
+import MessageSound from "/audio/Whatsapp_Message.mp3";
 const Whatsapp = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [message, setMessage] = useState("");
@@ -42,12 +42,12 @@ const Whatsapp = () => {
     <>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="fixed bottom-10 right-10 z-50"
+        className="fixed bottom-10 right-10 z-10 bg-transparent p-0 border-none"
       >
         <img
           src="/whatsapp.png"
           alt="WhatsApp"
-          className="w-20 h-20 transition-transform hover:scale-110 cursor-pointer"
+          className="w-20 h-20 transition-transform hover:scale-110 cursor-pointer rounded-full"
         />
       </button>
 
