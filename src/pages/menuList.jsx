@@ -33,7 +33,7 @@ const Menulist = ({ activeSection, setActiveSection }) => {
     <nav className="fixed top-[40px] left-0 w-full z-20 bg-white shadow-md px-4 lg:px-6 py-3">
       <div className="flex justify-between items-center max-w-screen-xl mx-auto">
         <button
-          className="lg:hidden text-2xl text-rose-500"
+          className="lg:hidden text-2xl text-orange-500"
           onClick={() => setMenuOpen(true)}
           aria-label="Open Menu"
         >
@@ -42,7 +42,7 @@ const Menulist = ({ activeSection, setActiveSection }) => {
         <img src={Simplelogo} alt="Logo" className="h-10 w-auto" />
 
         <div className="hidden  lg:flex space-x-6">
-          {["home", "about","product","gallery", "blog",  "contact"].map(
+          {["home", "about", "product", "gallery", "blog", "contact"].map(
             (item) => (
               <a
                 key={item}
@@ -60,7 +60,7 @@ const Menulist = ({ activeSection, setActiveSection }) => {
                   }
                 }}
                 className={`text-lg font-semibold px-4 py-2 rounded-md ${
-                  activeSection === item ? "text-rose-500" : "text-gray-800"
+                  activeSection === item ? "text-orange-500" : "text-gray-800"
                 }`}
               >
                 {item.charAt(0).toUpperCase() + item.slice(1)}
@@ -90,7 +90,7 @@ const Menulist = ({ activeSection, setActiveSection }) => {
           <FaTimes size={20} />
         </button>
         <nav className="flex flex-col space-y-6 mt-6">
-          {["home", "about","product","gallery", "blog", "contact" ].map(
+          {["home", "about", "product", "gallery", "blog", "contact"].map(
             (item) => (
               <a
                 key={item}
@@ -100,7 +100,7 @@ const Menulist = ({ activeSection, setActiveSection }) => {
                   setMenuOpen(false);
                   const section = document.getElementById(item);
                   if (section) {
-                    const navHeight = 80; // Adjust this value to match your nav height in px
+                    const navHeight = 80; 
                     const y =
                       section.getBoundingClientRect().top +
                       window.scrollY -
@@ -109,7 +109,7 @@ const Menulist = ({ activeSection, setActiveSection }) => {
                   }
                 }}
                 className={`text-lg font-semibold px-4 py-2 rounded-md ${
-                  activeSection === item ? "text-rose-500" : "text-gray-700"
+                  activeSection === item ? "text-orange-500" : "text-gray-700"
                 }`}
               >
                 {item.charAt(0).toUpperCase() + item.slice(1)}
